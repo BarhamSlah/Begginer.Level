@@ -31,3 +31,12 @@ Each folder corresponds to a specific challenge or topic. You can find the main 
 1. **Clone the repository:**
    ```bash
    git clone [https://github.com/BarhamSlah/Begginer.Level.git](https://github.com/BarhamSlah/Begginer.Level.git)
+   ```
+
+## Learning Path
+
+This repository is the first stage of the Java learning path.
+
+**Main topics:** variables and data types, input/output, operators, conditions, loops, methods, arrays, Strings, and basic problem-solving.
+
+When you are comfortable with these foundations, continue to [UpperBegginer](https://github.com/BarhamSlah/UpperBegginer) for objects, constructors, object-oriented programming, exceptions, collections, and other core Java concepts.
